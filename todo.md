@@ -17,12 +17,9 @@
   
 
 ### Stability [epic]
---> Turn on DCHECK [task]
---> Run unit-tests [task]
+- Turn on DCHECK [task]
+- Run unit-tests [task]
 
-
-Remove workaround [task]
-  - Fake process 7777
 
   
 Handle Shared memory [epic]
@@ -35,15 +32,16 @@ Handle Shared memory [epic]
   - Histogram
   
 
-Infra(Github) [epic]
---> 빌드봇
---> 개발 환경 개선
+### Infra(Github) [epic]
+- Build bots
+- ETC
 
 
-Run on Android [epic]
---> Fix build breaks on Android.
+- Run on Android [epic]
+  - Fix build breaks on Android.
 
-
+- Remove workaround [task]
+  - Fake process 7777
 
 
   
