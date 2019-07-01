@@ -40,4 +40,8 @@
 
 ### Infra(Github) [epic]
 - Build bots.
+  - Daily binary for Android
+  - Daily binary for PC
+  - Daily binary for Tizen
+  - Build test for pull request
 - ETC
