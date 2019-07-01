@@ -20,7 +20,6 @@
 - font
 - discardable shared memory
 - audio
-- video
 - Visited links
 - Ruleset
 - Histogram
