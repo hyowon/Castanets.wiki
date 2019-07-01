@@ -15,13 +15,13 @@
   - Check cookie and cache policy in renderer-side loading. [subtask]
 
 ### Handle Shared memory [epic]
-  - font
-  - discardable shared memory
-  - audio
-  - video
-  - Visited links
-  - Ruleset
-  - Histogram
+- font
+- discardable shared memory
+- audio
+- video
+- Visited links
+- Ruleset
+- Histogram
 
 ### Run on Android [epic]
 - Fix build breaks on Android [task]
