@@ -1,29 +1,50 @@
-[Loader for Castanets]
-1. Incomplete loading in the default path
-2. loader service를 사용하는 architecture
-3. Hybrid loader architecture
- - file:// 처리 (webapp 시나리오)
- - cookie, cache 등 처리
 
-[Shared memory 관련 구현]
-1. Incomplete loading in the default path
-2. gpu compositing
- - command buffer
- - gpu(texture) buffer
- - shared state
-3. font
-4. discardable shared memory
-5. audio
-6. video
-7. visited links
- 
-[workaround 제거]
-- fake process 7777 코드 제거
-- histogram
-- visited links (shared memory)
-- ruleset file
+### Enable GPU features on Castanets. [epic]
+- Enable GPU compositing for castanets_69 branch. [task]
+  - Share command buffer & one-copy texture from renderer to GPU process. [subtask]
+  
+- WebGL and 2D Canvas support on Castanets [task]
+  - Share get buffer from GPU to renderer process. [subtask]
+  - Handle shared state. [subtask]
+  
 
-[안정화 작업]
-- debug 빌드 및 실행
-- unit test 돌리기
-- unit test 코드 추가(?)
+### [Feature] Resource Loader Architecture Design and Optimization for Distributed Web Engine [epic]
+- Network service to run on renderer device. [task]
+  - The connection between utility(network service) and renderer process using Unix domain sockets. [subtask]
+  - Automatic launch of network service process on renderer device. [subtask]
+  - Handle file protocol in renderer-side loading. [subtask]
+  - Check cookie and cache policy in renderer-side loading. [subtask]
+  
+
+### Stability [epic]
+--> Turn on DCHECK [task]
+--> Run unit-tests [task]
+
+
+Remove workaround [task]
+  - Fake process 7777
+
+  
+Handle Shared memory [epic]
+  - font
+  - discardable shared memory
+  - audio 
+  - video
+  - Visited links
+  - Ruleset
+  - Histogram
+  
+
+Infra(Github) [epic]
+--> 빌드봇
+--> 개발 환경 개선
+
+
+Run on Android [epic]
+--> Fix build breaks on Android.
+
+
+
+
+  
+  
