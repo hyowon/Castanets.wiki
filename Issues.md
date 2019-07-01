@@ -10,9 +10,9 @@
 ### [Feature] Resource Loader Architecture Design and Optimization for Distributed Web Engine [epic]
 - Network service to run on renderer device: _How should media player be handled in this case? Network service on both side?_ [task]
   - The connection between utility(network service) and renderer process using Unix domain sockets. [subtask]
-  - Automatic launch of network service process on renderer device. [subtask]
   - Handle file protocol in renderer-side loading. [subtask]
   - Check cookie and cache policy in renderer-side loading. [subtask]
+- Automatic launch of network service process on renderer device. [task]
 
 ### Handle Shared memory [epic]
 - font
