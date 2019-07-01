@@ -7,14 +7,16 @@
   - Share get buffer from GPU to renderer process. [subtask]
   - Handle shared state. [subtask]
 
-### MM on Castanets. [epic]
-
 ### [Feature] Resource Loader Architecture Design and Optimization for Distributed Web Engine [epic]
 - Network service to run on renderer device: _How should media player be handled in this case? Network service on both side?_ [task]
   - The connection between utility(network service) and renderer process using Unix domain sockets. [subtask]
   - Handle file protocol in renderer-side loading. [subtask]
   - Check cookie and cache policy in renderer-side loading. [subtask]
 - Automatic launch of network service process on renderer device. [task]
+
+### Shared Memory Sync in Multiple Connections Scenario [epic]
+
+### MM on Castanets. [epic]
 
 ### Handle Shared memory [epic]
 - Handle shared memory for font.
@@ -43,5 +45,5 @@
   - Daily binary for Android
   - Daily binary for PC
   - Daily binary for Tizen
-  - Build test for pull request
+  - Build test for Pull Request
 - ETC
