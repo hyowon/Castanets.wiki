@@ -26,7 +26,7 @@
 ### Run on Android [epic]
 - Fix build breaks on Android [task]
 
-### Refactor? [epic]
+### Refactor [epic]
 - Remove workaround [task]
   - Fake process 7777 [subtask]
 
