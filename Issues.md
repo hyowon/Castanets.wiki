@@ -8,7 +8,7 @@
   - Handle shared state. [subtask]
 
 ### [Feature] Resource Loader Architecture Design and Optimization for Distributed Web Engine [epic]
-- Network service to run on renderer device. [task]
+- Network service to run on renderer device: _How should media player be handled in this case? Network service on both side? _[task]
   - The connection between utility(network service) and renderer process using Unix domain sockets. [subtask]
   - Automatic launch of network service process on renderer device. [subtask]
   - Handle file protocol in renderer-side loading. [subtask]
@@ -23,12 +23,15 @@
 - Ruleset
 - Histogram
 
+### Service Discovery Manager [epic]
+- Migrate SDM from 63 and check if it is working properly with 69 [Task]
+
 ### Run on Android [epic]
 - Fix build breaks on Android [task]
 
 ### Refactor [epic]
 - Remove workaround [task]
-  - Fake process 7777 [subtask]
+  - Fake process 7777: _Let's be more specific_ [subtask]
 
 ### Stability [epic]
 - Turn on DCHECK [task]
