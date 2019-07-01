@@ -17,27 +17,27 @@
 - Automatic launch of network service process on renderer device. [task]
 
 ### Handle Shared memory [epic]
-- font
-- discardable shared memory
-- audio
-- Visited links
-- Ruleset
-- Histogram
+- Handle shared memory for font.
+- Handle shared memory for discardable shared memory.
+- Handle shared memory for audio.
+- Handle shared memory for visited links.
+- Handle shared memory for ruleset.
+- Handle shared memory for histogram.
 
 ### Service Discovery Manager [epic]
-- Migrate SDM from 63 and check if it is working properly with 69 [Task]
+- Migrate SDM from 63 and check if it is working properly with 69. [Task]
 
 ### Run on Android [epic]
-- Fix build breaks on Android [task]
+- Fix build breaks on Android. [task]
 
 ### Refactor [epic]
 - Remove workaround [task]
-  - Fake process 7777: _Let's be more specific_ [subtask]
+  - Remove workaround for fake process 7777 : _Let's be more specific_ [subtask]
 
 ### Stability [epic]
-- Turn on DCHECK [task]
-- Run unit-tests [task]
+- Turn on DCHECK. [task]
+- Run unit-tests. [task]
 
 ### Infra(Github) [epic]
-- Build bots
+- Build bots.
 - ETC
