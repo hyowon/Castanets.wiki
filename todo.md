@@ -6,7 +6,7 @@
 - WebGL and 2D Canvas support on Castanets [task]
   - Share get buffer from GPU to renderer process. [subtask]
   - Handle shared state. [subtask]
-  
+
 
 ### [Feature] Resource Loader Architecture Design and Optimization for Distributed Web Engine [epic]
 - Network service to run on renderer device. [task]
@@ -14,15 +14,9 @@
   - Automatic launch of network service process on renderer device. [subtask]
   - Handle file protocol in renderer-side loading. [subtask]
   - Check cookie and cache policy in renderer-side loading. [subtask]
-  
-
-### Stability [epic]
-- Turn on DCHECK [task]
-- Run unit-tests [task]
 
 
-  
-Handle Shared memory [epic]
+### Handle Shared memory [epic]
   - font
   - discardable shared memory
   - audio 
@@ -30,19 +24,21 @@ Handle Shared memory [epic]
   - Visited links
   - Ruleset
   - Histogram
-  
+
+
+### Stability [epic]
+- Turn on DCHECK [task]
+- Run unit-tests [task]
+
 
 ### Infra(Github) [epic]
 - Build bots
 - ETC
 
 
-- Run on Android [epic]
-  - Fix build breaks on Android.
+### Run on Android [epic]
+- Fix build breaks on Android [task]
+
 
 - Remove workaround [task]
   - Fake process 7777
-
-
-  
-  
